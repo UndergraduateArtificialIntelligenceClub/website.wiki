@@ -1,1 +1,1 @@
-The wiki is split up by each page with a detailed breakdown on how to extend it or update information.
+The wiki is split up by each page with a detailed breakdown on how to extend it or update information. Make sure you take a look at the [astro docs](https://docs.astro.build) as well. Whenever possible try to use their Image component set to the webp format for improved performance.
