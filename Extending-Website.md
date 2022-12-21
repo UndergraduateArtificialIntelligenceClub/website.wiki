@@ -1,0 +1,1 @@
+The wiki is split up by each page with a detailed breakdown on how to extend it or update information.
